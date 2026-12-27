@@ -8,10 +8,7 @@ tags: [soc-lab]
 
 ## Notes
 
-## Commands / configs
-```bash
 
-```
 
 
 
