@@ -8,9 +8,5 @@ tags: [soc-lab]
 
 ## Notes
 
-
-
-
-
-
+## Screenshots
 
