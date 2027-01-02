@@ -1,0 +1,89 @@
+{
+  "name": "plan",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.3.2",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Week 3 plan: the 8 techniques I will test on windows-target with Atomic Red Team (Days 15-17).",
+  "techniques": [
+    {
+      "techniqueID": "T1136",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1136.001",
+      "color": "#e60d0d",
+      "comment": "Week 3 test plan"
+    },
+    {
+      "techniqueID": "T1053",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1053.005",
+      "color": "#e60d0d",
+      "comment": "Week 3 test plan"
+    },
+    {
+      "techniqueID": "T1059",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059.001",
+      "color": "#e60d0d",
+      "comment": "Week 3 test plan"
+    },
+    {
+      "techniqueID": "T1547",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1547.001",
+      "color": "#e60d0d",
+      "comment": "Week 3 test plan"
+    },
+    {
+      "techniqueID": "T1003",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1003.001",
+      "color": "#e60d0d",
+      "comment": "Week 3 test plan"
+    },
+    {
+      "techniqueID": "T1087",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1087.001",
+      "color": "#e60d0d",
+      "comment": "Week 3 test plan"
+    },
+    {
+      "techniqueID": "T1685",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1685.005",
+      "color": "#e60d0d",
+      "comment": "Week 3 test plan"
+    },
+    {
+      "techniqueID": "T1082",
+      "color": "#e60d0d",
+      "comment": "Week 3 test plan"
+    }
+  ],
+  "legendItems": [
+    {
+      "label": "Planned test (Week 3)",
+      "color": "#e60d0d"
+    }
+  ],
+  "showTacticRowBackground": false,
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false
+}
